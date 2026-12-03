@@ -1,0 +1,47 @@
+﻿@page "{id:int}"
+@model TicketBooking.Pages.Movie.EditModel
+
+<h2>Edit Movie Details</h2>
+
+<div>
+    <form method="Post">
+        <input type="hidden" asp-for="movie.Id" />
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <div>
+            <label>Movie Name</label>
+            <input asp-for="movie.Name" class="form-control" />
+        </div>
+        <div>
+            <label>Description</label>
+            <input asp-for="movie.Description" class="form-control" />
+         </div> 
+            <div>
+                <label>Director</label>
+                <input asp-for="movie.Director" class="form-control" />
+            </div> 
+            <div>
+                <label>Release Date</label>
+                <input asp-for="movie.ReleaseDate" class="form-control" />
+        </div>
+        <div>
+            <label>Genre</label>
+            <input asp-for="movie.Genre" class="form-control" />
+        </div> 
+        <div>
+            <label>Available Seats</label>
+            <input asp-for="movie.AvailableSeats" class="form-control" />
+        </div> 
+        <div>
+            <label>Price</label>
+            <input asp-for="movie.Price" class="form-control" />
+        </div>
+        <div>
+            <label>Show Time</label>
+            <input asp-for="movie.ShowTime" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-primary mt-3">Update</button>
+        <a asp-page="/Index" class="btn btn-secondary mt-3">Home</a>
+
+    </form>
+</div>
